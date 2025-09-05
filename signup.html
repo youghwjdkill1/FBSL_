@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FBsl</title>
+    <script type="importmap">
+    {
+        "imports": {
+            "firebase/app": "https://www.gstatic.com/firebasejs/10.12.4/firebase-app.js",
+            "firebase/auth": "https://www.gstatic.com/firebasejs/10.12.4/firebase-auth.js"
+    
+        }
+    }
+    </script>
+</head>
+<body>
+    <div class="main">
+        <h2>Sign Up</h2>
+        <form id="signup-form" novalidate>
+            
+            <label for="email">email:</label>
+            <input type="text" id="email" name="email" required><br><br>
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+            
+            <button type="submit" id="submit">회원가입 하기</button>
+            
+            <a href="./login.html">로그인 하러 가기</a>
+            <a href="./index.html">돌아가기</a>
+        </form> 
+    </div>
+
+    <script type="module" src="../backend/signup.js"></script>
+
+</body>
+</html>
